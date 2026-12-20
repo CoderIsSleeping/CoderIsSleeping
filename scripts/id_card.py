@@ -109,7 +109,7 @@ def front(photo_b64):
       <path d="M22 40V20M22 30l-8-6M22 26l8-6M14 24v-6M30 20v-5" stroke="#f3c98b" stroke-width="2" fill="none" stroke-linecap="round"/>
       <circle cx="14" cy="17" r="2" fill="#4ade80"/><circle cx="30" cy="14" r="2" fill="#22d3ee"/><circle cx="22" cy="18" r="2" fill="#f3c98b"/>
     </g>
-    {engraved(x + 92, y + 52, "DEPARTMENT OF BACKEND ENGINEERING", 15, 800, SANS, spacing=1.2)}
+    {engraved(x + 92, y + 52, "DEPARTMENT OF ENGINEERING", 15, 800, SANS, spacing=1.2)}
     {engraved(x + 92, y + 72, "BIT MESRA DIVISION · PERSONNEL IDENTIFICATION", 9.5, 700, MONO, spacing=1.6, color="#6b3d1e")}
     {engraved(x + CW - 34, y + 52, "B-01", 22, 900, SANS, anchor="end")}
     <path d="M{x + 34} {y + 96}h{CW - 68}" stroke="#3a1f10" stroke-opacity=".5" stroke-width="2"/>
