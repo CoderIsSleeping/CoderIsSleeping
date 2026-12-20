@@ -18,10 +18,10 @@
 ## 👀 About Me
 
 <div align="center">
-  <img src="assets/terminal.svg" width="88%" alt="whoami: Adnan Adil, backend-focused software engineer, B.Tech EEE at BIT Mesra (CGPA 8.65), SIH 2025 National Winner, 500+ DSA problems, LeetCode Knight 1892" />
+  <img src="assets/id-card.svg" width="88%" alt="Flipping copper ID card. Front: Adnan Adil, Backend Engineer, GenAI and LLM systems, SIH 2025 National Winner, LeetCode Knight 1892. Back: B.Tech EEE at BIT Mesra (CGPA 8.65); REST APIs, MERN, FastAPI, LLMs, RAG, computer vision; building multi-agent AI systems and edge CV pipelines; open to backend / GenAI roles." />
 </div>
 
-<img src="assets/divider.svg" width="100%" height="12" alt="" />
+<img src="assets/divider.svg" width="100%" height="24" alt="" />
 
 ## 🧪 What I'm Building
 
@@ -105,26 +105,24 @@ Dual-signal attendance verification for colleges running on a Raspberry Pi.
 
 </div>
 
-<img src="assets/divider.svg" width="100%" height="12" alt="" />
+<img src="assets/divider.svg" width="100%" height="24" alt="" />
 
 ## 🔭 Experience
 
 **Research Intern — AI-Based Attendance System with Shoe Monitoring** *(Jun 2026 – Jul 2026)*
 Real-time face recognition + footwear detection pipeline (YuNet, SFace, YOLOv8) deployed on Raspberry Pi 5 with multi-threaded capture and async inference — see [`ml-attendence-summer-project`](https://github.com/CoderIsSleeping/ml-attendence-summer-project) above.
 
-<img src="assets/divider.svg" width="100%" height="12" alt="" />
+<img src="assets/divider.svg" width="100%" height="24" alt="" />
 
 ## 🏆 Achievements
 
 <div align="center">
 
-<img src="assets/achievements.svg" width="88%" alt="SIH 2025 National Winner · SIH 2024 Internal Round Winner · 500+ DSA problems · LeetCode Knight 1892" />
-
-<sub>🥈 also: <b>SIH 2024 Internal Round Winner</b> — 1st among 75+ teams</sub>
+<img src="assets/commendations.svg" width="96%" alt="Commendations: Smart India Hackathon 2025 National Winner (top 0.2% of 8.26 lakh+); 500+ DSA problems solved; LeetCode Knight, max rating 1892; SIH 2024 internal winner (1st of 75+ teams)" />
 
 </div>
 
-<img src="assets/divider.svg" width="100%" height="12" alt="" />
+<img src="assets/divider.svg" width="100%" height="24" alt="" />
 
 ## 🧰 Tech Stack
 
@@ -132,13 +130,14 @@ Real-time face recognition + footwear detection pipeline (YuNet, SFace, YOLOv8) 
 
 <img src="https://skillicons.dev/icons?i=cpp,c,js,py,nodejs,express,react,nextjs,fastapi,mongodb,mysql,git,github,postman,opencv,raspberrypi,vercel,netlify" />
 
-**GenAI / ML:** LLM APIs (Gemini, OpenAI) · Prompt Engineering · RAG · Vector Search · FAISS · Embedding Models · YOLOv8
-**Auth & Security:** JWT · OAuth 2.0 · RBAC · Helmet · Rate Limiting
-**CS Fundamentals:** DSA · OOP · DBMS · Operating Systems · Computer Networks
+<br/><br/>
+<img src="assets/stack-board.svg" width="96%" alt="Tech stack departure board: Languages C++, JavaScript, Python, C; Backend Node.js, Express, FastAPI; Frontend React, Next.js, TypeScript; Data MongoDB, MySQL, SQLite; GenAI LLM APIs, RAG, FAISS, embeddings; Vision OpenCV, YOLOv8, Raspberry Pi; Security JWT, OAuth2, RBAC, Helmet" />
+
+<sub>also: Prompt Engineering · Vector Search · Rate Limiting · DSA · OOP · DBMS · OS · Computer Networks</sub>
 
 </div>
 
-<img src="assets/divider.svg" width="100%" height="12" alt="" />
+<img src="assets/divider.svg" width="100%" height="24" alt="" />
 
 ## 📊 GitHub Stats
 
@@ -155,7 +154,7 @@ Real-time face recognition + footwear detection pipeline (YuNet, SFace, YOLOv8) 
   <img src="https://raw.githubusercontent.com/CoderIsSleeping/CoderIsSleeping/output/contribution-pulse.svg" width="100%" alt="Animated contribution pulse: last year of GitHub activity" />
 </div>
 
-<img src="assets/divider.svg" width="100%" height="12" alt="" />
+<img src="assets/divider.svg" width="100%" height="24" alt="" />
 
 <div align="center">
 
@@ -165,6 +164,6 @@ Real-time face recognition + footwear detection pipeline (YuNet, SFace, YOLOv8) 
 [![Gmail](https://img.shields.io/badge/-adnanadil93045%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:adnanadil93045@gmail.com)
 [![LeetCode](https://img.shields.io/badge/-adnan0103-FFA116?style=flat-square&logo=leetcode&logoColor=black)](https://leetcode.com/u/adnan0103/)
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2a5298,100:1e3c72&height=100&section=footer" width="100%"/>
+<img src="assets/footer.svg" width="80%" alt="process exited with code 0 — thanks for stopping by" />
 
 </div>

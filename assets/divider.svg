@@ -1,21 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 12" width="1200" height="12" preserveAspectRatio="none" role="presentation">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 24" width="1200" height="24" preserveAspectRatio="none" role="presentation">
   <defs>
-    <linearGradient id="base" x1="0" x2="1">
-      <stop offset="0" stop-color="#60a5fa" stop-opacity="0"/>
-      <stop offset=".5" stop-color="#60a5fa" stop-opacity=".35"/>
-      <stop offset="1" stop-color="#60a5fa" stop-opacity="0"/>
+    <linearGradient id="fade" x1="0" x2="1">
+      <stop offset="0" stop-color="#c08457" stop-opacity="0"/><stop offset=".15" stop-color="#c08457" stop-opacity=".55"/>
+      <stop offset=".85" stop-color="#c08457" stop-opacity=".55"/><stop offset="1" stop-color="#c08457" stop-opacity="0"/>
     </linearGradient>
-    <linearGradient id="beam" x1="0" x2="1">
-      <stop offset="0" stop-color="#22d3ee" stop-opacity="0"/>
-      <stop offset=".5" stop-color="#a78bfa"/>
-      <stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
-    </linearGradient>
+    <filter id="g" x="-5%" y="-200%" width="110%" height="500%"><feGaussianBlur stdDeviation="2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
     <style>
-      .beam { animation: run 3.5s ease-in-out infinite; }
-      @keyframes run { from { transform: translateX(-260px); } to { transform: translateX(1200px); } }
-      @media (prefers-reduced-motion: reduce) { .beam { animation: none; opacity: 0; } }
+      .p { fill: none; stroke: #7dd3fc; stroke-width: 2.5; stroke-linecap: round; stroke-dasharray: 70 1400; animation: run 4s linear infinite; }
+      .p2 { stroke: #a78bfa; animation-delay: -2s; }
+      @keyframes run { from { stroke-dashoffset: 70; } to { stroke-dashoffset: -1270; } }
+      @media (prefers-reduced-motion: reduce) { .p { display: none; } }
     </style>
   </defs>
-  <rect y="5" width="1200" height="2" fill="url(#base)"/>
-  <rect class="beam" y="4" width="260" height="4" rx="2" fill="url(#beam)"/>
+  <path d="M0 12H260L272 6H520L532 12H700L712 18H940L952 12H1200" fill="none" stroke="url(#fade)" stroke-width="1.5"/>
+  <g filter="url(#g)"><path class="p" d="M0 12H260L272 6H520L532 12H700L712 18H940L952 12H1200"/><path class="p p2" d="M0 12H260L272 6H520L532 12H700L712 18H940L952 12H1200"/></g>
+  <circle cx="260" cy="12" r="3" fill="#0b1020" stroke="#c08457" stroke-width="1.5"/><circle cx="520" cy="6" r="3" fill="#0b1020" stroke="#c08457" stroke-width="1.5"/><circle cx="700" cy="12" r="3" fill="#0b1020" stroke="#c08457" stroke-width="1.5"/><circle cx="940" cy="18" r="3" fill="#0b1020" stroke="#c08457" stroke-width="1.5"/>
 </svg>
