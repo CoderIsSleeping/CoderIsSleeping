@@ -143,10 +143,7 @@ Real-time face recognition + footwear detection pipeline (YuNet, SFace, YOLOv8) 
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=CoderIsSleeping&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="165" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=CoderIsSleeping&layout=compact&theme=tokyonight&hide_border=true" height="165" />
-
-<img src="https://streak-stats.demolab.com/?user=CoderIsSleeping&theme=tokyonight&hide_border=true" />
+<img src="https://raw.githubusercontent.com/CoderIsSleeping/CoderIsSleeping/output/stats-panel.svg" width="100%" alt="GitHub telemetry panel: commits, contributions, streaks, languages and readouts for CoderIsSleeping" />
 
 </div>
 

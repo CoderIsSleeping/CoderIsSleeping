@@ -14,9 +14,9 @@ from datetime import date
 
 CELL, GAP = 14, 4
 STEP = CELL + GAP
-LEFT, TOP = 46, 74
+LEFT, TOP = 46, 92
 SWEEP_SECONDS = 7
-LEVEL_COLORS = ["#161b2e", "#1e40af", "#3b82f6", "#8b5cf6", "#22d3ee"]
+LEVEL_COLORS = ["#141a2b", "#6b3d1e", "#b0693a", "#f3c98b", "#7dd3fc"]
 MONTHS = "Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split()
 
 
@@ -108,10 +108,13 @@ def render(user, days):
       <stop offset="1" stop-color="#a5f3fc" stop-opacity=".9"/>
     </linearGradient>
     <linearGradient id="lineGrad" x1="0" x2="1">
-      <stop offset="0" stop-color="#3b82f6"/><stop offset=".5" stop-color="#8b5cf6"/><stop offset="1" stop-color="#22d3ee"/>
+      <stop offset="0" stop-color="#b0693a"/><stop offset=".5" stop-color="#f3c98b"/><stop offset="1" stop-color="#7dd3fc"/>
     </linearGradient>
     <linearGradient id="areaGrad" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#8b5cf6" stop-opacity=".35"/><stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/>
+      <stop offset="0" stop-color="#f3c98b" stop-opacity=".28"/><stop offset="1" stop-color="#f3c98b" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="copper" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f0b98a"/><stop offset=".4" stop-color="#c88250"/><stop offset=".6" stop-color="#f0bf92"/><stop offset="1" stop-color="#a8653a"/>
     </linearGradient>
     <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
       <feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
@@ -119,9 +122,9 @@ def render(user, days):
     <clipPath id="gridClip"><rect x="{LEFT - 4}" y="{TOP - 4}" width="{grid_w + 4}" height="{7 * STEP + 4}"/></clipPath>
     <style>
       text {{ font-family: 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; }}
-      .title {{ font-size: 18px; font-weight: 700; fill: #e2e8f0; }}
-      .stat {{ font-size: 13px; fill: #94a3b8; }} .stat b, .num {{ fill: #f8fafc; font-weight: 700; }}
-      .m, .d {{ font-size: 11px; fill: #64748b; }}
+      .title {{ font-size: 15px; font-weight: 800; letter-spacing: 2px; fill: #2b170b; }}
+      .stat {{ font-size: 11.5px; fill: #5a3218; font-family: 'JetBrains Mono',Consolas,monospace; }} .num {{ fill: #2b170b; font-weight: 800; }}
+      .m, .d {{ font-size: 11px; fill: #8a5a33; }}
       .c {{ fill: {LEVEL_COLORS[0]}; opacity: 0; animation: appear .5s ease-out forwards; }}
       .l1 {{ fill: {LEVEL_COLORS[1]}; }} .l2 {{ fill: {LEVEL_COLORS[2]}; }} .l3 {{ fill: {LEVEL_COLORS[3]}; }} .l4 {{ fill: {LEVEL_COLORS[4]}; }}
       .on {{ transform-box: fill-box; transform-origin: center; animation: pulse {SWEEP_SECONDS}s ease-out infinite; }}
@@ -145,10 +148,13 @@ def render(user, days):
     </style>
   </defs>
 
-  <rect x="1" y="1" width="{width - 2}" height="{height - 2}" rx="16" fill="#0b1020" stroke="#ffffff" stroke-opacity=".08"/>
-  <circle class="live" cx="{LEFT + 4}" cy="31" r="5" fill="#22d3ee" filter="url(#glow)"/>
-  <text class="title" x="{LEFT + 18}" y="37">contribution pulse</text>
-  <text class="stat" x="{LEFT + grid_w}" y="37" text-anchor="end"><tspan class="num">{total}</tspan> contributions in the last year · current streak <tspan class="num">{current}</tspan> · longest <tspan class="num">{longest}</tspan></text>
+  <rect x="1" y="1" width="{width - 2}" height="{height - 2}" rx="18" fill="#070b16" stroke="#c08457" stroke-opacity=".45"/>
+  <rect x="1" y="1" width="{width - 2}" height="44" rx="18" fill="url(#copper)"/>
+  <rect x="1" y="30" width="{width - 2}" height="15" fill="url(#copper)"/>
+  <rect x="1" y="44" width="{width - 2}" height="2" fill="#3a1f10"/>
+  <circle class="live" cx="{LEFT - 14}" cy="23" r="5" fill="#16a34a"/>
+  <text class="title" x="{LEFT}" y="29">CONTRIBUTION PULSE</text>
+  <text class="stat" x="{LEFT + grid_w}" y="29" text-anchor="end"><tspan class="num">{total}</tspan> contributions in the last year · current streak <tspan class="num">{current}</tspan> · longest <tspan class="num">{longest}</tspan></text>
 
   {"".join(months)}
   <text class="d" x="{LEFT - 10}" y="{TOP + 1 * STEP + 11}" text-anchor="end">Mon</text>
@@ -166,7 +172,7 @@ def render(user, days):
   <g class="peak">
     <circle cx="{pts[peak_col][0]:.1f}" cy="{pts[peak_col][1]:.1f}" r="4" fill="none" stroke="#22d3ee" stroke-width="2"/>
     <circle cx="{pts[peak_col][0]:.1f}" cy="{pts[peak_col][1]:.1f}" r="4" fill="#22d3ee" style="animation:none"/>
-    <text class="m" x="{pts[peak_col][0]:.1f}" y="{pts[peak_col][1] - 12:.1f}" text-anchor="middle" style="fill:#a5f3fc">peak · {peak}</text>
+    <text class="m" x="{pts[peak_col][0]:.1f}" y="{pts[peak_col][1] - 12:.1f}" text-anchor="middle" style="fill:#f3c98b">peak · {peak}</text>
   </g>
 </svg>
 '''

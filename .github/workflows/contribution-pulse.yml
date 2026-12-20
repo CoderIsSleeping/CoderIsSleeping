@@ -1,4 +1,4 @@
-name: Generate Contribution Pulse
+name: Generate Profile Telemetry
 
 on:
   schedule:
@@ -25,6 +25,11 @@ jobs:
         run: |
           mkdir -p output
           python scripts/contrib_pulse.py CoderIsSleeping output/contribution-pulse.svg
+
+      - name: Render stats panel
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python scripts/stats_panel.py CoderIsSleeping output/stats-panel.svg
 
       - name: Push output to output branch
         uses: crazy-max/ghaction-github-pages@v4
