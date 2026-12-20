@@ -149,17 +149,11 @@ Real-time face recognition + footwear detection pipeline (YuNet, SFace, YOLOv8) 
 
 <img src="https://streak-stats.demolab.com/?user=CoderIsSleeping&theme=tokyonight&hide_border=true" />
 
-<img src="https://github-profile-trophy.vercel.app/?username=CoderIsSleeping&theme=tokyonight&no-frame=true&row=1&column=7&margin-w=8" />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=CoderIsSleeping&theme=tokyo-night&hide_border=true&area=true" width="100%" />
-
 </div>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CoderIsSleeping/CoderIsSleeping/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/CoderIsSleeping/CoderIsSleeping/output/github-contribution-grid-snake.svg" />
-  <img alt="contribution snake animation" src="https://raw.githubusercontent.com/CoderIsSleeping/CoderIsSleeping/output/github-contribution-grid-snake.svg" width="100%"/>
-</picture>
+<div align="center">
+  <img src="https://raw.githubusercontent.com/CoderIsSleeping/CoderIsSleeping/output/contribution-pulse.svg" width="100%" alt="Animated contribution pulse: last year of GitHub activity" />
+</div>
 
 <img src="assets/divider.svg" width="100%" height="12" alt="" />
 
