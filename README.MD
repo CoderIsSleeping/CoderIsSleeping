@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/hero.svg" width="100%" alt="Hi, I'm Adnan Adil — Backend Engineer · GenAI &amp; LLM Systems · SIH 2025 National Winner" />
+<img src="assets/binary-tree.svg" width="100%" alt="Adnan Adil — Backend Engineer · GenAI &amp; LLM Systems · SIH 2025 National Winner, beside a swaying tree drawn in binary with falling bit-leaves" />
 
 <a href="https://github.com/CoderIsSleeping">
   <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=20&pause=1200&color=60A5FA&center=true&vCenter=true&width=750&lines=Building+scalable+REST+APIs+%26+MERN+applications;Engineering+multi-agent+LLM+%2B+RAG+%2B+FAISS+pipelines;Training+computer-vision+models+for+edge+deployment;National+Winner+%40+Smart+India+Hackathon+2025;500%2B+DSA+problems+solved+%7C+LeetCode+Knight+(1892)" />
