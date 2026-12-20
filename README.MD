@@ -1,9 +1,9 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e3c72,100:2a5298&height=210&section=header&text=Hi%20There,%20I'm%20Adnan%20Adil&fontSize=42&fontColor=ffffff&animation=fadeIn&desc=Backend%20Engineer%20%7C%20GenAI%20%26%20LLM%20Systems%20%7C%20SIH%202025%20National%20Winner&descAlignY=62&descSize=17" width="100%"/>
+<img src="assets/hero.svg" width="100%" alt="Hi, I'm Adnan Adil — Backend Engineer · GenAI &amp; LLM Systems · SIH 2025 National Winner" />
 
 <a href="https://github.com/CoderIsSleeping">
-  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=20&pause=1200&color=2A5298&center=true&vCenter=true&width=750&lines=Building+scalable+REST+APIs+%26+MERN+applications;Engineering+multi-agent+LLM+%2B+RAG+%2B+FAISS+pipelines;Training+computer-vision+models+for+edge+deployment;National+Winner+%40+Smart+India+Hackathon+2025;500%2B+DSA+problems+solved+%7C+LeetCode+Knight+(1892)" />
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=20&pause=1200&color=60A5FA&center=true&vCenter=true&width=750&lines=Building+scalable+REST+APIs+%26+MERN+applications;Engineering+multi-agent+LLM+%2B+RAG+%2B+FAISS+pipelines;Training+computer-vision+models+for+edge+deployment;National+Winner+%40+Smart+India+Hackathon+2025;500%2B+DSA+problems+solved+%7C+LeetCode+Knight+(1892)" />
 </a>
 
 <p>
@@ -17,17 +17,11 @@
 
 ## 👀 About Me
 
-```yaml
-name:        Adnan Adil
-role:        Backend-Focused Software Engineer
-education:   B.Tech EEE @ Birla Institute of Technology, Mesra (CGPA 8.65/10.0)
-focus:       REST APIs · MERN · FastAPI · LLMs · RAG · Vector Search · Computer Vision
-currently:   Shipping multi-agent AI systems & edge computer-vision pipelines
-flex:        🏆 National Winner, Smart India Hackathon 2025 (top 0.2% of 8.26L+ participants)
-fun_fact:    Solved 500+ DSA problems · LeetCode Knight, max rating 1892
-```
+<div align="center">
+  <img src="assets/terminal.svg" width="88%" alt="whoami: Adnan Adil, backend-focused software engineer, B.Tech EEE at BIT Mesra (CGPA 8.65), SIH 2025 National Winner, 500+ DSA problems, LeetCode Knight 1892" />
+</div>
 
----
+<img src="assets/divider.svg" width="100%" height="12" alt="" />
 
 ## 🧪 What I'm Building
 
@@ -111,28 +105,26 @@ Dual-signal attendance verification for colleges running on a Raspberry Pi.
 
 </div>
 
----
+<img src="assets/divider.svg" width="100%" height="12" alt="" />
 
 ## 🔭 Experience
 
 **Research Intern — AI-Based Attendance System with Shoe Monitoring** *(Jun 2026 – Jul 2026)*
 Real-time face recognition + footwear detection pipeline (YuNet, SFace, YOLOv8) deployed on Raspberry Pi 5 with multi-threaded capture and async inference — see [`ml-attendence-summer-project`](https://github.com/CoderIsSleeping/ml-attendence-summer-project) above.
 
----
+<img src="assets/divider.svg" width="100%" height="12" alt="" />
 
 ## 🏆 Achievements
 
 <div align="center">
 
-| 🥇 | Achievement | Detail |
-|:---:|---|---|
-| 🏆 | **Smart India Hackathon 2025 — National Winner** | Top 0.2% of 8.26 Lakh+ participants |
-| 🥈 | **Smart India Hackathon 2024 — Internal Round Winner** | 1st position among 75+ teams |
-| ⚔️ | **LeetCode Knight** | Max rating 1892 · 500+ problems solved |
+<img src="assets/achievements.svg" width="88%" alt="SIH 2025 National Winner · SIH 2024 Internal Round Winner · 500+ DSA problems · LeetCode Knight 1892" />
+
+<sub>🥈 also: <b>SIH 2024 Internal Round Winner</b> — 1st among 75+ teams</sub>
 
 </div>
 
----
+<img src="assets/divider.svg" width="100%" height="12" alt="" />
 
 ## 🧰 Tech Stack
 
@@ -146,7 +138,7 @@ Real-time face recognition + footwear detection pipeline (YuNet, SFace, YOLOv8) 
 
 </div>
 
----
+<img src="assets/divider.svg" width="100%" height="12" alt="" />
 
 ## 📊 GitHub Stats
 
@@ -155,9 +147,11 @@ Real-time face recognition + footwear detection pipeline (YuNet, SFace, YOLOv8) 
 <img src="https://github-readme-stats.vercel.app/api?username=CoderIsSleeping&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="165" />
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=CoderIsSleeping&layout=compact&theme=tokyonight&hide_border=true" height="165" />
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=CoderIsSleeping&theme=tokyonight&hide_border=true" />
+<img src="https://streak-stats.demolab.com/?user=CoderIsSleeping&theme=tokyonight&hide_border=true" />
 
 <img src="https://github-profile-trophy.vercel.app/?username=CoderIsSleeping&theme=tokyonight&no-frame=true&row=1&column=7&margin-w=8" />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=CoderIsSleeping&theme=tokyo-night&hide_border=true&area=true" width="100%" />
 
 </div>
 
@@ -167,7 +161,7 @@ Real-time face recognition + footwear detection pipeline (YuNet, SFace, YOLOv8) 
   <img alt="contribution snake animation" src="https://raw.githubusercontent.com/CoderIsSleeping/CoderIsSleeping/output/github-contribution-grid-snake.svg" width="100%"/>
 </picture>
 
----
+<img src="assets/divider.svg" width="100%" height="12" alt="" />
 
 <div align="center">
 

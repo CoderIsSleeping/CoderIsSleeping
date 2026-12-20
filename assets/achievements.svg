@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 220" width="900" height="220" role="img" aria-label="Achievements: SIH 2025 National Winner (top 0.2%), 500+ DSA problems solved, LeetCode Knight max rating 1892">
+  <defs>
+    <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fbbf24"/><stop offset="1" stop-color="#f97316"/></linearGradient>
+    <linearGradient id="g2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#60a5fa"/><stop offset="1" stop-color="#22d3ee"/></linearGradient>
+    <linearGradient id="g3" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#a78bfa"/><stop offset="1" stop-color="#f0abfc"/></linearGradient>
+    <style>
+      .card { fill: #0b1020; stroke: #ffffff; stroke-opacity: .09; }
+      .track { fill: none; stroke: #ffffff; stroke-opacity: .08; stroke-width: 10; }
+      .arc { fill: none; stroke-width: 10; stroke-linecap: round; stroke-dasharray: 283; stroke-dashoffset: 283; transform: rotate(-90deg); transform-box: fill-box; transform-origin: center; }
+      .a1 { stroke: url(#g1); animation: fillArc 1.6s cubic-bezier(.2,.8,.2,1) .3s forwards; }
+      .a2 { stroke: url(#g2); animation: fillArc2 1.6s cubic-bezier(.2,.8,.2,1) .6s forwards; }
+      .a3 { stroke: url(#g3); animation: fillArc3 1.6s cubic-bezier(.2,.8,.2,1) .9s forwards; }
+      .big { font: 800 24px 'Segoe UI', Ubuntu, Arial, sans-serif; fill: #f8fafc; }
+      .lbl { font: 700 16px 'Segoe UI', Ubuntu, Arial, sans-serif; fill: #e2e8f0; }
+      .sub { font: 500 13px 'Segoe UI', Ubuntu, Arial, sans-serif; fill: #94a3b8; }
+      .in  { opacity: 0; animation: rise .7s ease-out forwards; }
+      .d1 { animation-delay: .8s; } .d2 { animation-delay: 1.1s; } .d3 { animation-delay: 1.4s; }
+      .shine { animation: shine 4s ease-in-out 2s infinite; }
+      @keyframes fillArc  { to { stroke-dashoffset: 0; } }
+      @keyframes fillArc2 { to { stroke-dashoffset: 28; } }
+      @keyframes fillArc3 { to { stroke-dashoffset: 62; } }
+      @keyframes rise { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+      @keyframes shine { 0%,70%,100% { opacity: 0; } 80% { opacity: .9; } }
+      @media (prefers-reduced-motion: reduce) {
+        * { animation: none !important; }
+        .in { opacity: 1; } .a1 { stroke-dashoffset: 0; } .a2 { stroke-dashoffset: 28; } .a3 { stroke-dashoffset: 62; }
+      }
+    </style>
+  </defs>
+
+  <!-- card 1 -->
+  <g>
+    <rect class="card" x="6" y="6" width="284" height="208" rx="16"/>
+    <circle class="track" cx="148" cy="82" r="45"/>
+    <circle class="arc a1" cx="148" cy="82" r="45"/>
+    <text class="big in d1" x="148" y="91" text-anchor="middle">🏆</text>
+    <circle class="shine" cx="178" cy="50" r="3" fill="#fde68a"/>
+    <text class="lbl in d1" x="148" y="160" text-anchor="middle">SIH 2025 · National Winner</text>
+    <text class="sub in d1" x="148" y="184" text-anchor="middle">top 0.2% of 8.26 lakh+ participants</text>
+  </g>
+
+  <!-- card 2 -->
+  <g>
+    <rect class="card" x="308" y="6" width="284" height="208" rx="16"/>
+    <circle class="track" cx="450" cy="82" r="45"/>
+    <circle class="arc a2" cx="450" cy="82" r="45"/>
+    <text class="big in d2" x="450" y="91" text-anchor="middle">500+</text>
+    <text class="lbl in d2" x="450" y="160" text-anchor="middle">DSA Problems Solved</text>
+    <text class="sub in d2" x="450" y="184" text-anchor="middle">C++ · graphs · DP · trees</text>
+  </g>
+
+  <!-- card 3 -->
+  <g>
+    <rect class="card" x="610" y="6" width="284" height="208" rx="16"/>
+    <circle class="track" cx="752" cy="82" r="45"/>
+    <circle class="arc a3" cx="752" cy="82" r="45"/>
+    <text class="big in d3" x="752" y="91" text-anchor="middle">1892</text>
+    <text class="lbl in d3" x="752" y="160" text-anchor="middle">LeetCode Knight ⚔️</text>
+    <text class="sub in d3" x="752" y="184" text-anchor="middle">max contest rating</text>
+  </g>
+</svg>
